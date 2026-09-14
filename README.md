@@ -9,9 +9,20 @@
   <br/><br/>
   
   <h2>💻 Programador Web & Técnico Informático</h2>
-  <p>Desarrollador en formación (DAW) con experiencia en automatización de procesos.</p>
- 
+  <p>Desarrollador en formación (DAW) con experiencia en automatización de procesos y ERP.</p>
+  <p>Actualmente estudiando el master Big data e IA en Tajamar</p>
   
+  <hr />
+
+  <h2>💼 Experiencia Profesional</h2>
+  <div align="left" style="max-width: 600px; margin: 0 auto;">
+    <p><b>BIT Technologies GmbH</b> (En remoto, Madrid)</p>
+    <ul>
+      <li><b>ERP & Automation Consultant - NetSuite</b> (jun. 2026 - sept. 2026 · 4 meses) — Jornada completa | <i>n8n, NetSuite</i></li>
+      <li><b>ERP & Automation Consultant - NetSuite</b> (mar. 2026 - jun. 2026 · 4 meses) — Contrato de prácticas | <i>n8n, NetSuite</i></li>
+    </ul>
+  </div>
+
   <hr />
 
   <h2>🛠️ Conocimientos Técnicos</h2>
