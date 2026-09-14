@@ -10,7 +10,7 @@
   
   <h2>💻 Programador Web & Técnico Informático</h2>
   <p>Desarrollador en formación (DAW) con experiencia en automatización de procesos.</p>
-  <p>Actualmente en <b>Bit-Technologies Gmbh</b> trabajando con n8n, Oracle NetSuite ERP y JavaScript.</p>
+ 
   
   <hr />
 
