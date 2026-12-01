@@ -51,7 +51,7 @@
   <table>
     <tr>
       <td align="center" width="140">
-        <img src="assets/dp800.png" width="120" alt="Microsoft Certified: SQL AI Developer Associate" />
+        <img src="dp800.png" width="120" alt="Microsoft Certified: SQL AI Developer Associate" />
       </td>
       <td align="left">
         <b>Microsoft Certified: SQL AI Developer Associate (DP-800)</b><br/>
@@ -130,6 +130,4 @@
   <hr />
 
   <br/>
-
-
 </div>
