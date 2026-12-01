@@ -46,9 +46,20 @@
       <li><b>CFGM Sistemas Microinformáticos y Redes (SMR)</b> — Valle del Miro (2022 - 2024)</li>
     </ul>
   </div>
-  <p>
-    <img src="https://img.shields.io/badge/Microsoft_Certified-SQL_AI_Developer_Associate_(DP--800)-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" />
-  </p>
+  <br/>
+  <h3>🏅 Certificaciones</h3>
+  <table>
+    <tr>
+      <td align="center" width="140">
+        <img src="assets/dp800.png" width="120" alt="Microsoft Certified: SQL AI Developer Associate" />
+      </td>
+      <td align="left">
+        <b>Microsoft Certified: SQL AI Developer Associate (DP-800)</b><br/>
+        <i>Microsoft Azure</i><br/><br/>
+        Certificación oficial que acredita el desarrollo de soluciones de bases de datos con IA (RAG, LLMs, búsqueda vectorial e híbrida, embeddings), T-SQL avanzado, seguridad y optimización en Azure SQL y Microsoft Fabric.
+      </td>
+    </tr>
+  </table>
 
   <hr />
 
